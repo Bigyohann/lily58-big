@@ -11,6 +11,55 @@
       #binding-cells = <0>;
       bindings = <&kp EQUAL &kp GT>;
     };
+
+    dot_spc_macro: dot_spc_macro {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp DOT &kp SPACE &sk LSHFT>;
+    };
+
+    // Native macOS US-QWERTY dead-key macros (no Unicode Hex Input needed).
+    fr_eacute: fr_eacute {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(E) &kp E>;
+    };
+
+    fr_egrave: fr_egrave {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(GRAVE) &kp E>;
+    };
+
+    fr_ecirc: fr_ecirc {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(I) &kp E>;
+    };
+
+    fr_agrave: fr_agrave {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(GRAVE) &kp A>;
+    };
+
+    fr_ugrave: fr_ugrave {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(GRAVE) &kp U>;
+    };
+
+    fr_ccedil: fr_ccedil {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(C)>;
+    };
+
+    fr_euro: fr_euro {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&kp LA(LS(N2))>;
+    };
   };
 };
 

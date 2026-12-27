@@ -59,6 +59,20 @@ ZMK_TRI_STATE(
 ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(INS)>, <&kp LC(X)>;
               tapping-term-ms = <200>;)
 
+// Balanced layer-tap (timeless feel) for outer layer keys like DEV.
+ZMK_HOLD_TAP(smart_lt, bindings = <&mo>, <&kp>;
+             flavor = "balanced"; tapping-term-ms = <200>;
+             quick-tap-ms = <QUICK_TAP_MS>;)
+
+// Smart Cmd+Tab window switcher (requires tri-state module).
+ZMK_TRI_STATE(
+    swapper, bindings = <&kt LGUI>, <&kp TAB>, <&kt LGUI>;
+    ignored-key-positions = <RT0 RT1>;)
+
+// Tap: period | double-tap: period + space + sticky-shift.
+ZMK_TAP_DANCE(dot_spc, bindings = <&kp DOT>, <&dot_spc_macro>;
+              tapping-term-ms = <200>;)
+
 &uc {
   default-mode = <UC_MODE_MACOS>;
 };

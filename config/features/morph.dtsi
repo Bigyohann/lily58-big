@@ -5,3 +5,8 @@
 // Tap: left/right parenthesis | Shft + tap: less-than/greater-than.
 SIMPLE_MORPH(lpar_lt, SFT, &kp LPAR, &kp LT)
 SIMPLE_MORPH(rpar_gt, SFT, &kp RPAR, &kp GT)
+
+// Tap: backspace | Shft + tap: delete.
+ZMK_MOD_MORPH(bspc_del, bindings = <&kp BACKSPACE>, <&kp DELETE>;
+              mods = <(MOD_LSFT | MOD_RSFT)>;
+              keep-mods = <(MOD_RSFT)>;)

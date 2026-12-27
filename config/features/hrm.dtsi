@@ -18,7 +18,7 @@
 #ifndef THUMBS
 #define THUMBS LH3 LH2 LH1 LH0 RH0 RH1 RH2 RH3 // Thumb keys.
 #endif
-#define QUICK_TAP_MS 150
+#define QUICK_TAP_MS 175
 
 #define MAKE_HRM(NAME, HOLD, TAP, TRIGGER_POS)                                 \
   ZMK_HOLD_TAP(NAME, bindings = <HOLD>, <TAP>; flavor = "balanced";            \
