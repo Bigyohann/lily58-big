@@ -203,16 +203,16 @@ layers:
   - F11
   - '='
   - '`'
-  - '!'
-  - '@'
-  - '#'
-  - $
+  - '&hml LCTRL EXCL'
+  - '&hml LALT AT'
+  - '&hml LGUI HASH'
+  - '&hml LSHFT DOLLAR'
   - '%'
   - ^
-  - '&'
-  - KP MULTIPLY
-  - (
-  - )
+  - '&hmr RSHFT AMPS'
+  - '&hmr LGUI KP_MULTIPLY'
+  - '&hmr LALT LPAR'
+  - '&hmr LCTRL RPAR'
   - '~'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -262,15 +262,15 @@ layers:
   - '0'
   - {t: ▽, type: trans}
   - F1
-  - F2
-  - F3
-  - F4
-  - F5
+  - '&hml LCTRL F2'
+  - '&hml LALT F3'
+  - '&hml LGUI F4'
+  - '&hml LSHFT F5'
   - F6
   - ←
-  - DOWN ARROW
-  - UP ARROW
-  - RIGHT ARROW
+  - '&hmr RSHFT DOWN_ARROW'
+  - '&hmr LGUI UP_ARROW'
+  - '&hmr LALT RIGHT_ARROW'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - F7
@@ -327,9 +327,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ←
-  - ↓
-  - UP ARROW
-  - →
+  - '&hmr RSHFT DOWN'
+  - '&hmr LGUI UP_ARROW'
+  - '&hmr LALT RIGHT'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
