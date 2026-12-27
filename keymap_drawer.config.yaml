@@ -1,6 +1,13 @@
 draw_config:
   append_colon_to_layer_header: false
   dark_mode: auto
+  draw_key_sides: true
+  key_w: 62
+  key_h: 56
+  combo_w: 28
+  combo_h: 26
+  svg_extra_style: |
+    text.combo { font-size: 9px; }
 
 parse_config:
   zmk_additional_includes:
@@ -37,26 +44,43 @@ parse_config:
     "&kp LC(INS)": Copy
     "&kp LC(X)": Cut
     "&kp LS(INS)": Paste
+    "&kp LC(LS(LA(LGUI)))": Hyper
+    "&kp LG(SPACE)": Spotlight
 
-    "&kp LG(LC(LEFT))": Prev Desk
-    "&kp LG(LC(RIGHT))": Next Desk
-    "&kp LG(LC(LS(A)))": Pin App
-    "&kp LG(LC(LS(Q)))": Pin Win
+    "&arrow": "->"
+    "&equalsarrow": "=>"
+    "&fr_eacute": "é"
+    "&fr_egrave": "è"
+    "&fr_ecirc": "ê"
+    "&fr_agrave": "à"
+    "&fr_ugrave": "ù"
+    "&fr_ccedil": "ç"
+    "&fr_euro": "€"
 
-    "&swapper": Next Win
-    "&kp LS(TAB)": Prev Win
-    "&dot_spc": Sentence
-    "&num_dance": { "t": "Numword", "s": "Sticky Num" }
-    "&magic_shift": { "t": Magic, "h": "Shift" }
-    "&smart_mouse": Smart Mouse
+    "&swapper": "Win ⇄"
+    "&dot_spc": {t: ".", s: ".␣⇧"}
+    "&bspc_del": {t: "⌫", s: "⌦"}
+    "&num_word RAISE": NumWord
+    "&magic_shift LSHFT 0": {t: "Magic", h: "Shift"}
+    "&magic_shift": {t: "Magic", h: "Shift"}
+    "&smart_mouse": Mouse
+    "&tog 1": "Win"
+    "&tog 2": "Game"
 
-    "&hml LS(LCTRL) TAB": Tab
-    "&hm_combo_ldr": Leader
-    "&hm_combo_ldrsh": Shift+Leader
-    "&hm_combo_lpar": { "t": "(", "right": "<" }
-    "&hm_combo_rpar": { "t": ")", "right": ">" }
-    "&kp LBKT": { "t": "[", "right": "{" }
-    "&kp RBKT": { "t": "]", "right": "}" }
+    "&hml LS(LCTRL) TAB": {t: "⇥", h: "⌃⇧"}
+    "&hm_combo_lpar RS(LALT) 0": {t: "(", s: "<", h: "⌥⇧"}
+    "&hm_combo_rpar RS(LCTRL) 0": {t: ")", s: ">", h: "⌃⇧"}
+    "&lpar_lt": {t: "(", s: "<"}
+    "&rpar_gt": {t: ")", s: ">"}
+    "&kp LBKT": {t: "[", s: "{"}
+    "&kp RBKT": {t: "]", s: "}"}
+
+    "&rgb_ug RGB_TOG": RGB
+    "&rgb_ug RGB_EFF": Eff +
+    "&rgb_ug RGB_BRI": Bri +
+    "&rgb_ug RGB_BRD": Bri -
+    "&rgb_ug RGB_HUI": Hue +
+    "&rgb_ug RGB_SAI": Sat +
 
     "&mmv MOVE_UP": Mouse ↑
     "&mmv MOVE_DOWN": Mouse ↓
@@ -68,15 +92,16 @@ parse_config:
     "&msc SCRL_LEFT": Scroll ←
     "&msc SCRL_RIGHT": Scroll →
 
-    "&mkp LCLK": Left Click
-    "&mkp RCLK": Right Click
-    "&mkp MCLK": Middle Click
-    "&mkp MB4": Back Click
-    "&mkp MB5": Forward Click
+    "&mkp LCLK": LClick
+    "&mkp RCLK": RClick
+    "&mkp MCLK": MClick
+    "&mkp MB4": Back
+    "&mkp MB5": Fwd
 
   zmk_combos:
-    combo_cut: { align: bottom, o: 0.15 }
-    combo_ldrsh: { align: top, o: 1.35 }
+    combo_cut: {align: bottom, o: 0.25}
+    combo_lpar: {align: top, o: 0.1}
+    combo_rpar: {align: top, o: 0.1}
 
   zmk_keycode_map:
     # custom mappings
@@ -88,7 +113,16 @@ parse_config:
     RGUI: Gui
     LSHFT: Shift
     RSHFT: Shift
+    LEFT_ALT: Alt
+    RIGHT_ALT: Alt
+    LEFT_CONTROL: Ctrl
+    RIGHT_CONTROL: Ctrl
+    LEFT_GUI: Gui
+    RIGHT_GUI: Gui
+    LEFT_SHIFT: Shift
+    RIGHT_SHIFT: Shift
 
+    BACKSPACE: ⌫
     BSPC: ⌫
     DEL: ⌦
     ESC: Esc
@@ -106,21 +140,27 @@ parse_config:
     DOWN: ↓
     LEFT: ←
     RIGHT: →
+    UP_ARROW: ↑
+    DOWN_ARROW: ↓
+    LEFT_ARROW: ←
+    RIGHT_ARROW: →
+    KP_MULTIPLY: "*"
+    KP_PLUS: "+"
 
-    # Custom glyphs for volume/media
-    C_MUTE: $$mdi:volume-off$$
-    C_PP: $$mdi:play-pause$$
-    C_PLAY: $$mdi:play$$
-    C_PAUSE: $$mdi:pause$$
-    C_STOP: $$mdi:stop$$
-    C_NEXT: $$mdi:skip-forward$$
-    C_PREV: $$mdi:skip-backward$$
-    C_PREVIOUS: $$mdi:skip-backward$$
-    C_VOL_UP: $$mdi:volume-high$$
-    C_VOL_DN: $$mdi:volume-medium$$
-    C_VOLUME_DOWN: $$mdi:volume-medium$$
-    C_BRI_UP: $$mdi:brightness-7$$
-    C_BRI_DN: $$mdi:brightness-5$$
+    # Unicode glyphs for volume/media (no external network fetch in CI)
+    C_MUTE: "🔇"
+    C_PP: "⏯"
+    C_PLAY: "▶"
+    C_PAUSE: "⏸"
+    C_STOP: "⏹"
+    C_NEXT: "⏭"
+    C_PREV: "⏮"
+    C_PREVIOUS: "⏮"
+    C_VOL_UP: "🔊"
+    C_VOL_DN: "🔉"
+    C_VOLUME_DOWN: "🔉"
+    C_BRI_UP: "☀"
+    C_BRI_DN: "🔅"
 
     # defaults
     AMPERSAND: "&"

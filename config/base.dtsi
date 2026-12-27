@@ -76,3 +76,13 @@ ZMK_TAP_DANCE(dot_spc, bindings = <&kp DOT>, <&dot_spc_macro>;
 &uc {
   default-mode = <UC_MODE_MACOS>;
 };
+
+/ {
+  conditional_layers {
+    compatible = "zmk,conditional-layers";
+    tri_layer {
+      if-layers = <LOWER RAISE>;
+      then-layer = <DEV>;
+    };
+  };
+};

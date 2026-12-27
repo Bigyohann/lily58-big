@@ -4,7 +4,7 @@
 #define COMBO_IDLE_FAST 150
 #define COMBO_IDLE_SLOW 50
 
-ZMK_COMBO(toggle_windows,   &tog 1,      LH1 RH1,     MACOS WINDOWS, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(toggle_windows,   &tog 1,      LB0 RB0,     MACOS WINDOWS, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 #ifdef LN5
 ZMK_COMBO(toggle_gaming,    &tog 2,      LN5 RN5,     MACOS WINDOWS, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 #endif

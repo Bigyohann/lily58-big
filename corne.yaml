@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: corne}
 layers:
   Macos:
-  - '&smart_lt 5 ESC'
+  - {t: 'Esc', h: 'Dev'}
   - Q
   - W
   - E
@@ -12,20 +12,20 @@ layers:
   - I
   - O
   - P
-  - '&bspc_del'
+  - {t: ⌫, s: ⌦}
   - ⇥
-  - '&hml LCTRL A'
-  - '&hml LALT S'
-  - '&hml LGUI D'
-  - '&hml LSHFT F'
+  - {t: 'A', h: 'Ctrl'}
+  - {t: 'S', h: 'Alt'}
+  - {t: 'D', h: 'Gui'}
+  - {t: 'F', h: 'Shift'}
   - G
   - H
-  - '&hmr RSHFT J'
-  - '&hmr LGUI K'
-  - '&hmr LALT L'
-  - '&hmr LCTRL SEMI'
+  - {t: 'J', h: 'Shift'}
+  - {t: 'K', h: 'Gui'}
+  - {t: 'L', h: 'Alt'}
+  - {t: ';', h: 'Ctrl'}
   - ''''
-  - LEFT SHIFT
+  - Shift
   - Z
   - X
   - C
@@ -34,17 +34,17 @@ layers:
   - N
   - M
   - ','
-  - Sentence
+  - {t: ., s: .␣⇧}
   - /
   - '-'
-  - Meh+Gui
+  - Hyper
   - Lower
   - ␣
   - ⏎
   - Raise
   - {t: Magic, h: Shift}
   Windows:
-  - '&smart_lt 5 ESC'
+  - {t: 'Esc', h: 'Dev'}
   - Q
   - W
   - E
@@ -55,20 +55,20 @@ layers:
   - I
   - O
   - P
-  - '&bspc_del'
+  - {t: ⌫, s: ⌦}
   - ⇥
-  - '&hml LALT A'
-  - '&hml LCTRL S'
-  - '&hml LGUI D'
-  - '&hml LSHFT F'
+  - {t: 'A', h: 'Alt'}
+  - {t: 'S', h: 'Ctrl'}
+  - {t: 'D', h: 'Gui'}
+  - {t: 'F', h: 'Shift'}
   - G
   - H
-  - '&hmr RSHFT J'
-  - '&hmr LGUI K'
-  - '&hmr LCTRL L'
-  - '&hmr LALT SEMI'
+  - {t: 'J', h: 'Shift'}
+  - {t: 'K', h: 'Gui'}
+  - {t: 'L', h: 'Ctrl'}
+  - {t: ';', h: 'Alt'}
   - ''''
-  - LEFT SHIFT
+  - Shift
   - Z
   - X
   - C
@@ -77,17 +77,16 @@ layers:
   - N
   - M
   - ','
-  - Sentence
+  - {t: ., s: .␣⇧}
   - /
   - '-'
-  - LEFT GUI
+  - Gui
   - Lower
   - ␣
   - ⏎
   - Raise
   - {t: Magic, h: Shift}
-  Gaming: [Esc, Q, W, E, R, T, Y, U, I, O, P, BACKSPACE, ⇥, A, S, D, F, G, H, J, K, L, ;, '''', LEFT SHIFT, Z, X, C, V, B, N, M, ',', ., /, '-', LEFT GUI, LEFT ALT,
-    ␣, ⏎, Raise, Lower]
+  Gaming: [Esc, Q, W, E, R, T, Y, U, I, O, P, ⌫, ⇥, A, S, D, F, G, H, J, K, L, ;, '''', Shift, Z, X, C, V, B, N, M, ',', ., /, '-', Gui, Alt, ␣, ⏎, Raise, Lower]
   Lower:
   - BT Clr
   - BT 1
@@ -95,25 +94,25 @@ layers:
   - BT 3
   - BT 4
   - BT 5
-  - $$mdi:skip-backward$$
-  - $$mdi:play$$
-  - $$mdi:skip-forward$$
-  - $$mdi:volume-medium$$
-  - $$mdi:volume-high$$
+  - ⏮
+  - ▶
+  - ⏭
+  - 🔉
+  - 🔊
   - ⌦
   - '`'
-  - '&hml LCTRL EXCL'
-  - '&hml LALT AT'
-  - '&hml LGUI HASH'
-  - '&hml LSHFT DOLLAR'
+  - {t: '!', h: 'Ctrl'}
+  - {t: '@', h: 'Alt'}
+  - {t: '#', h: 'Gui'}
+  - {t: '$', h: 'Shift'}
   - '%'
   - ^
-  - '&hmr RSHFT AMPS'
-  - '&hmr LGUI KP_MULTIPLY'
-  - '&hmr LALT LPAR'
-  - '&hmr LCTRL RPAR'
+  - {t: '&', h: 'Shift'}
+  - {t: '*', h: 'Gui'}
+  - {t: '(', h: 'Alt'}
+  - {t: ')', h: 'Ctrl'}
   - '~'
-  - RGB TOG
+  - RGB
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -121,14 +120,14 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - _
-  - KP PLUS
+  - +
   - '{'
   - '}'
   - '|'
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - Gui+␣
+  - Spotlight
   - {t: ▽, type: trans}
   - {type: held alternate}
   Raise:
@@ -145,15 +144,15 @@ layers:
   - '0'
   - ⌫
   - F1
-  - '&hml LCTRL F2'
-  - '&hml LALT F3'
-  - '&hml LGUI F4'
-  - '&hml LSHFT F5'
+  - {t: 'F2', h: 'Ctrl'}
+  - {t: 'F3', h: 'Alt'}
+  - {t: 'F4', h: 'Gui'}
+  - {t: 'F5', h: 'Shift'}
   - F6
   - ←
-  - DOWN ARROW
-  - UP ARROW
-  - RIGHT ARROW
+  - ↓
+  - ↑
+  - →
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - F7
@@ -162,11 +161,11 @@ layers:
   - F10
   - F11
   - F12
-  - KP PLUS
+  - +
   - '-'
   - '='
-  - {t: '[', right: '{'}
-  - {t: ']', right: '}'}
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
   - \
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -181,11 +180,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&arrow'
-  - '&equalsarrow'
-  - '&fr_eacute'
-  - '&fr_egrave'
-  - '&fr_ecirc'
+  - ->
+  - =>
+  - é
+  - è
+  - ê
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Mouse ←
@@ -195,28 +194,28 @@ layers:
   - {t: ▽, type: trans}
   - ←
   - ↓
-  - UP ARROW
+  - ↑
   - →
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - RGB TOG
-  - RGB EFF
-  - RGB BRI
-  - RGB BRD
-  - RGB HUI
-  - RGB SAI
-  - '&fr_agrave'
-  - '&fr_ugrave'
-  - '&fr_ccedil'
-  - '&fr_euro'
+  - RGB
+  - Eff +
+  - Bri +
+  - Bri -
+  - Hue +
+  - Sat +
+  - à
+  - ù
+  - ç
+  - €
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
+  - LClick
   - {t: ▽, type: trans}
-  - Left Click
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   Mouse:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -249,9 +248,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Left Click
-  - Middle Click
-  - Right Click
+  - LClick
+  - MClick
+  - RClick
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -260,3 +259,35 @@ layers:
   - Scroll ↑
   - Scroll ↓
   - {t: ▽, type: trans}
+combos:
+- {p: [29, 30], k: "Win", l: ['Macos', 'Windows'], align: top, o: 0.15}
+- {p: [3, 4], k: "Mouse", l: ['Macos', 'Windows']}
+- {p: [38, 39], k: "NumWord", l: ['Macos', 'Windows'], align: bottom, o: 0.15}
+- {p: [6, 7], k: "Win ⇄", l: ['Macos', 'Windows']}
+- {p: [14, 15], k: {t: "⇥", h: "⌃⇧"}, l: ['Macos', 'Windows']}
+- {p: [2, 3], k: "Esc", l: ['Macos', 'Windows']}
+- {p: [26, 28], k: "Cut", l: ['Macos', 'Windows'], align: bottom, o: 0.25}
+- {p: [26, 27], k: "Copy", l: ['Macos', 'Windows']}
+- {p: [27, 28], k: "Paste", l: ['Macos', 'Windows']}
+- {p: [7, 8], k: {t: "⌫", s: "⌦"}, l: ['Macos', 'Windows']}
+- {p: [8, 9], k: "⌦", l: ['Macos', 'Windows']}
+- {p: [31, 32], k: {t: "[", s: "{"}, l: ['Macos', 'Windows']}
+- {p: [32, 33], k: {t: "]", s: "}"}, l: ['Macos', 'Windows']}
+- {p: [19, 20], k: {t: "(", s: "<", h: "⌥⇧"}, l: ['Macos', 'Windows']}
+- {p: [20, 21], k: {t: ")", s: ">", h: "⌃⇧"}, l: ['Macos', 'Windows']}
+- {p: [2, 14], k: "@", l: ['Macos', 'Windows']}
+- {p: [3, 15], k: "#", l: ['Macos', 'Windows']}
+- {p: [4, 16], k: "$", l: ['Macos', 'Windows']}
+- {p: [5, 17], k: "%", l: ['Macos', 'Windows']}
+- {p: [14, 26], k: "`", l: ['Macos', 'Windows']}
+- {p: [15, 27], k: "\\", l: ['Macos', 'Windows']}
+- {p: [16, 28], k: "=", l: ['Macos', 'Windows']}
+- {p: [17, 29], k: "~", l: ['Macos', 'Windows']}
+- {p: [6, 18], k: "^", l: ['Macos', 'Windows']}
+- {p: [7, 19], k: "+", l: ['Macos', 'Windows']}
+- {p: [8, 20], k: "*", l: ['Macos', 'Windows']}
+- {p: [9, 21], k: "&", l: ['Macos', 'Windows']}
+- {p: [18, 30], k: "_", l: ['Macos', 'Windows']}
+- {p: [19, 31], k: "-", l: ['Macos', 'Windows']}
+- {p: [20, 32], k: "/", l: ['Macos', 'Windows']}
+- {p: [21, 33], k: "|", l: ['Macos', 'Windows']}
