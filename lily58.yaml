@@ -183,7 +183,7 @@ layers:
   - BT 2
   - BT 3
   - BT 4
-  - {t: BT, h: '4'}
+  - BT 5
   - $$mdi:skip-backward$$
   - $$mdi:play$$
   - $$mdi:skip-forward$$

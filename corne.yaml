@@ -1,0 +1,262 @@
+layout: {zmk_keyboard: corne}
+layers:
+  Macos:
+  - {t: Esc, h: Dev}
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BACKSPACE
+  - ⇥
+  - '&hml LCTRL A'
+  - '&hml LALT S'
+  - '&hml LGUI D'
+  - '&hml LSHFT F'
+  - G
+  - H
+  - '&hmr RSHFT J'
+  - '&hmr LGUI K'
+  - '&hmr LALT L'
+  - '&hmr LCTRL SEMI'
+  - ''''
+  - LEFT SHIFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - '-'
+  - Meh+Gui
+  - Lower
+  - ␣
+  - ⏎
+  - Raise
+  - {t: Magic, h: Shift}
+  Windows:
+  - {t: Esc, h: Dev}
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BACKSPACE
+  - ⇥
+  - '&hml LALT A'
+  - '&hml LCTRL S'
+  - '&hml LGUI D'
+  - '&hml LSHFT F'
+  - G
+  - H
+  - '&hmr RSHFT J'
+  - '&hmr LGUI K'
+  - '&hmr LCTRL L'
+  - '&hmr LALT SEMI'
+  - ''''
+  - LEFT SHIFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - '-'
+  - LEFT GUI
+  - Lower
+  - ␣
+  - ⏎
+  - Raise
+  - {t: Magic, h: Shift}
+  Gaming: [Esc, Q, W, E, R, T, Y, U, I, O, P, BACKSPACE, ⇥, A, S, D, F, G, H, J, K, L, ;, '''', LEFT SHIFT, Z, X, C, V, B, N, M, ',', ., /, '-', LEFT GUI, LEFT ALT,
+    ␣, ⏎, Raise, Lower]
+  Lower:
+  - BT Clr
+  - BT 1
+  - BT 2
+  - BT 3
+  - BT 4
+  - BT 5
+  - $$mdi:skip-backward$$
+  - $$mdi:play$$
+  - $$mdi:skip-forward$$
+  - $$mdi:volume-medium$$
+  - $$mdi:volume-high$$
+  - ⌦
+  - '`'
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - KP MULTIPLY
+  - (
+  - )
+  - '~'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - _
+  - KP PLUS
+  - '{'
+  - '}'
+  - '|'
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - Gui+␣
+  - {t: ▽, type: trans}
+  - {type: held alternate}
+  Raise:
+  - '`'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - ⌫
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - ←
+  - DOWN ARROW
+  - UP ARROW
+  - RIGHT ARROW
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - F12
+  - KP PLUS
+  - '-'
+  - '='
+  - {t: '[', right: '{'}
+  - {t: ']', right: '}'}
+  - \
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  Dev:
+  - {type: held}
+  - {t: ▽, type: trans}
+  - Mouse ↑
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&arrow'
+  - '&equalsarrow'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Mouse ←
+  - Mouse ↓
+  - Mouse →
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ←
+  - ↓
+  - UP ARROW
+  - →
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB TOG
+  - RGB EFF
+  - RGB BRI
+  - RGB BRD
+  - RGB HUI
+  - RGB SAI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Left Click
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Mouse:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - PgUp
+  - Mouse ↑
+  - PgDn
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Scroll ←
+  - Mouse ←
+  - Mouse ↓
+  - Mouse →
+  - Scroll →
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Left Click
+  - Middle Click
+  - Right Click
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Scroll ↑
+  - Scroll ↓
+  - {t: ▽, type: trans}
