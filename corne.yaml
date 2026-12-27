@@ -151,9 +151,9 @@ layers:
   - '&hml LSHFT F5'
   - F6
   - ←
-  - '&hmr RSHFT DOWN_ARROW'
-  - '&hmr LGUI UP_ARROW'
-  - '&hmr LALT RIGHT_ARROW'
+  - DOWN ARROW
+  - UP ARROW
+  - RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - F7
@@ -194,9 +194,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ←
-  - '&hmr RSHFT DOWN'
-  - '&hmr LGUI UP_ARROW'
-  - '&hmr LALT RIGHT'
+  - ↓
+  - UP ARROW
+  - →
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - RGB TOG
