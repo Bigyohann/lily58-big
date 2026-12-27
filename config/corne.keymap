@@ -65,7 +65,7 @@
       display-name = "Raise";
       bindings = <
 &kp GRAVE  &kp N1        &kp N2       &kp N3       &kp N4        &kp N5                         &kp N6       &kp N7                &kp N8               &kp N9                  &kp N0  &kp BSPC
-&kp F1     &hml LCTRL F2 &hml LALT F3 &hml LGUI F4 &hml LSHFT F5 &kp F6                         &kp LEFT     &hmr RSHFT DOWN_ARROW &hmr LGUI UP_ARROW   &hmr LALT RIGHT_ARROW   &trans  &trans
+&kp F1     &hml LCTRL F2 &hml LALT F3 &hml LGUI F4 &hml LSHFT F5 &kp F6                         &kp LEFT     &kp DOWN_ARROW        &kp UP_ARROW         &kp RIGHT_ARROW         &trans  &trans
 &kp F7     &kp F8        &kp F9       &kp F10      &kp F11       &kp F12                        &kp KP_PLUS  &kp MINUS             &kp EQUAL            &kp LBKT                &kp RBKT &kp BSLH
                                       &trans       &trans        &trans                         &trans       &trans                &trans
       >;
@@ -75,7 +75,7 @@
       display-name = "Dev";
       bindings = <
 &trans           &trans           &mmv MOVE_UP     &trans           &trans           &trans          &arrow     &equalsarrow    &fr_eacute       &fr_egrave       &fr_ecirc  &trans
-&trans           &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &trans           &trans          &kp LEFT   &hmr RSHFT DOWN &hmr LGUI UP_ARROW &hmr LALT RIGHT &trans    &trans
+&trans           &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &trans           &trans          &kp LEFT   &kp DOWN        &kp UP_ARROW     &kp RIGHT        &trans    &trans
 &rgb_ug RGB_TOG  &rgb_ug RGB_EFF  &rgb_ug RGB_BRI  &rgb_ug RGB_BRD  &rgb_ug RGB_HUI  &rgb_ug RGB_SAI &fr_agrave &fr_ugrave    &fr_ccedil  &fr_euro    &trans     &trans
                                                    &trans           &trans           &mkp LCLK       &trans     &trans        &trans
       >;
