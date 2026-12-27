@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: corne}
 layers:
   Macos:
-  - {t: Esc, h: Dev}
+  - '&smart_lt 5 ESC'
   - Q
   - W
   - E
@@ -12,7 +12,7 @@ layers:
   - I
   - O
   - P
-  - BACKSPACE
+  - '&bspc_del'
   - ⇥
   - '&hml LCTRL A'
   - '&hml LALT S'
@@ -34,7 +34,7 @@ layers:
   - N
   - M
   - ','
-  - .
+  - Sentence
   - /
   - '-'
   - Meh+Gui
@@ -44,7 +44,7 @@ layers:
   - Raise
   - {t: Magic, h: Shift}
   Windows:
-  - {t: Esc, h: Dev}
+  - '&smart_lt 5 ESC'
   - Q
   - W
   - E
@@ -55,7 +55,7 @@ layers:
   - I
   - O
   - P
-  - BACKSPACE
+  - '&bspc_del'
   - ⇥
   - '&hml LALT A'
   - '&hml LCTRL S'
@@ -77,7 +77,7 @@ layers:
   - N
   - M
   - ','
-  - .
+  - Sentence
   - /
   - '-'
   - LEFT GUI
@@ -113,7 +113,7 @@ layers:
   - (
   - )
   - '~'
-  - {t: ▽, type: trans}
+  - RGB TOG
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -175,7 +175,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   Dev:
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Mouse ↑
   - {t: ▽, type: trans}
@@ -183,9 +183,9 @@ layers:
   - {t: ▽, type: trans}
   - '&arrow'
   - '&equalsarrow'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&fr_eacute'
+  - '&fr_egrave'
+  - '&fr_ecirc'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Mouse ←
@@ -205,10 +205,10 @@ layers:
   - RGB BRD
   - RGB HUI
   - RGB SAI
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&fr_agrave'
+  - '&fr_ugrave'
+  - '&fr_ccedil'
+  - '&fr_euro'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

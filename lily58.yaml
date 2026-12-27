@@ -12,8 +12,8 @@ layers:
   - '8'
   - '9'
   - '0'
-  - BACKSPACE
-  - {t: ⇥, h: Dev}
+  - '&bspc_del'
+  - '&smart_lt 5 TAB'
   - Q
   - W
   - E
@@ -48,7 +48,7 @@ layers:
   - N
   - M
   - ','
-  - .
+  - Sentence
   - /
   - Shift
   - Alt
@@ -71,8 +71,8 @@ layers:
   - '8'
   - '9'
   - '0'
-  - BACKSPACE
-  - {t: ⇥, h: Dev}
+  - '&bspc_del'
+  - '&smart_lt 5 TAB'
   - Q
   - W
   - E
@@ -107,7 +107,7 @@ layers:
   - N
   - M
   - ','
-  - .
+  - Sentence
   - /
   - Shift
   - LEFT GUI
@@ -308,7 +308,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Mouse ↑
   - {t: ▽, type: trans}
@@ -316,9 +316,9 @@ layers:
   - {t: ▽, type: trans}
   - '&arrow'
   - '&equalsarrow'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&fr_eacute'
+  - '&fr_egrave'
+  - '&fr_ecirc'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Mouse ←
@@ -340,10 +340,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&fr_agrave'
+  - '&fr_ugrave'
+  - '&fr_ccedil'
+  - '&fr_euro'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -352,7 +352,7 @@ layers:
   - Left Click
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held alternate}
+  - {type: held}
   - {t: ▽, type: trans}
   Mouse:
   - {t: ▽, type: trans}
