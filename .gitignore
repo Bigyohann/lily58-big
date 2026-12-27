@@ -1,0 +1,9 @@
+# Local environment & tooling
+.direnv/
+.west/
+.antigravitycli/
+.DS_Store
+
+# ZMK build outputs
+build/
+*.uf2

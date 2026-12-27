@@ -13,7 +13,7 @@ parse_config:
   preprocess: true
 
   skip_binding_parsing: false
-  
+
   # Improve sticky/mod tap visualizations
   sticky_label: "sticky"
   toggle_label: "toggle"
@@ -31,6 +31,7 @@ parse_config:
     "&bt BT_SEL 1": BT 2
     "&bt BT_SEL 2": BT 3
     "&bt BT_SEL 3": BT 4
+    "&bt BT_SEL 4": BT 5
     "&bt BT_CLR": BT Clr
 
     "&kp LC(INS)": Copy
@@ -49,7 +50,7 @@ parse_config:
     "&magic_shift": { "t": Magic, "h": "Shift" }
     "&smart_mouse": Smart Mouse
 
-    "&hml LS(LALT)TAB": Tab
+    "&hml LS(LCTRL) TAB": Tab
     "&hm_combo_ldr": Leader
     "&hm_combo_ldrsh": Shift+Leader
     "&hm_combo_lpar": { "t": "(", "right": "<" }
@@ -76,10 +77,6 @@ parse_config:
   zmk_combos:
     combo_cut: { align: bottom, o: 0.15 }
     combo_ldrsh: { align: top, o: 1.35 }
-    combo_lt: { hidden: true }
-    combo_gt: { hidden: true }
-    combo_lbrc: { hidden: true }
-    combo_rbrc: { hidden: true }
 
   zmk_keycode_map:
     # custom mappings
@@ -109,7 +106,7 @@ parse_config:
     DOWN: ↓
     LEFT: ←
     RIGHT: →
-    
+
     # Custom glyphs for volume/media
     C_MUTE: $$mdi:volume-off$$
     C_PP: $$mdi:play-pause$$

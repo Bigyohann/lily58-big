@@ -1,0 +1,26 @@
+name: Lint
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  yamllint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ibiqlik/action-yamllint@v3
+        with:
+          config_file: .yamllint.yml
+
+  keymap-parse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install keymap-drawer
+      - run: |
+          keymap -c keymap_drawer.config.yaml parse -z config/lily58.keymap -c 12 > /dev/null
+          keymap -c keymap_drawer.config.yaml parse -z config/corne.keymap -c 12 > /dev/null

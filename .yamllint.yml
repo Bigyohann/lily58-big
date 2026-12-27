@@ -1,0 +1,10 @@
+extends: relaxed
+
+rules:
+  line-length:
+    max: 120
+    level: warning
+  trailing-spaces: enable
+  new-line-at-end-of-file: enable
+  truthy:
+    allowed-values: ["true", "false", "on"]
