@@ -57,16 +57,16 @@ layers:
   - P
   - {t: ⌫, s: ⌦}
   - ⇥
-  - {t: 'A', h: 'Alt'}
-  - {t: 'S', h: 'Ctrl'}
-  - {t: 'D', h: 'Gui'}
+  - {t: 'A', h: 'Ctrl'}
+  - {t: 'S', h: 'Gui'}
+  - {t: 'D', h: 'Alt'}
   - {t: 'F', h: 'Shift'}
   - G
   - H
   - {t: 'J', h: 'Shift'}
-  - {t: 'K', h: 'Gui'}
-  - {t: 'L', h: 'Ctrl'}
-  - {t: ';', h: 'Alt'}
+  - {t: 'K', h: 'Alt'}
+  - {t: 'L', h: 'Gui'}
+  - {t: ';', h: 'Ctrl'}
   - ''''
   - Shift
   - Z

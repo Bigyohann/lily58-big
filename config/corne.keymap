@@ -35,7 +35,7 @@
       display-name = "Windows";
       bindings = <
 &smart_lt DEV ESC &kp Q        &kp W        &kp E        &kp R        &kp T                     &kp Y    &kp U        &kp I        &kp O        &kp P           &bspc_del
-&kp TAB           &hml LALT A  &hml LCTRL S &hml LGUI D  &hml LSHFT F &kp G                     &kp H    &hmr RSHFT J &hmr LGUI K  &hmr LCTRL L &hmr LALT SEMI  &kp SQT
+&kp TAB           &hml LCTRL A &hml LGUI S  &hml LALT D  &hml LSHFT F &kp G                     &kp H    &hmr RSHFT J &hmr LALT K  &hmr LGUI L  &hmr LCTRL SEMI &kp SQT
 &kp LEFT_SHIFT    &kp Z        &kp X        &kp C        &kp V        &kp B                     &kp N    &kp M        &kp COMMA    &dot_spc     &kp FSLH        &kp MINUS
                                           &kp LEFT_GUI &mo LOWER    &kp SPACE                 &kp RET  &mo RAISE    &magic_shift LSHFT 0
       >;
