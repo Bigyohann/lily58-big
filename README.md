@@ -1,10 +1,10 @@
-# Lily58 & Corne v3 — Config ZMK
+# Lily58 & Corne v3 — ZMK Config
 
-Configuration ZMK partagée pour deux claviers split sans fil (`nice_nano//zmk`) :
-- **Lily58** (écrans `nice!view`)
-- **Corne v3 MX** (écrans OLED SSD1306 + full LED, éteintes au démarrage)
+Shared ZMK configuration for two wireless split keyboards (`nice_nano//zmk`):
+- **Lily58** (`nice!view` displays)
+- **Corne v3 MX** (SSD1306 OLED displays + full RGB LEDs, off by default on boot)
 
-## Schémas des touches & combos
+## Keymaps & Combos
 
 ### Lily58
 ![Lily58 keymap](./lily58.svg)
@@ -12,29 +12,29 @@ Configuration ZMK partagée pour deux claviers split sans fil (`nice_nano//zmk`)
 ### Corne v3
 ![Corne keymap](./corne.svg)
 
-## Architecture
+## Structure
 
-- [`config/base.dtsi`](./config/base.dtsi) : configuration partagée (couches, `magic_shift`, `smart_mouse`, `smart_lt`, `swapper` / `swapper_win`, `dot_spc`, `conditional_layers`).
-- [`config/features/`](./config/features/) : `hrm.dtsi` (`QUICK_TAP_MS=175`), `combos.dtsi`, `macros.dtsi` (flèches + accents français macOS QWERTY U.S.), `morph.dtsi` (`lpar_lt`, `rpar_gt`, `bspc_del`), `mouse.dtsi`.
+- [`config/base.dtsi`](./config/base.dtsi): shared configuration (layers, `magic_shift`, `smart_mouse`, `smart_lt`, `swapper` / `swapper_win`, `dot_spc`, `conditional_layers`).
+- [`config/features/`](./config/features/): `hrm.dtsi` (`QUICK_TAP_MS=175`), `combos.dtsi`, `macros.dtsi` (arrows + native macOS US-QWERTY French accents), `morph.dtsi` (`lpar_lt`, `rpar_gt`, `bspc_del`), `mouse.dtsi`.
 - [`config/lily58.keymap`](./config/lily58.keymap) / [`config/lily58.conf`](./config/lily58.conf)
 - [`config/corne.keymap`](./config/corne.keymap) / [`config/corne.conf`](./config/corne.conf)
-- [`scripts/draw_keymaps.py`](./scripts/draw_keymaps.py) : génère `lily58.yaml`, `lily58.svg`, `corne.yaml`, `corne.svg` avec **tous les combos**.
+- [`scripts/draw_keymaps.py`](./scripts/draw_keymaps.py): generates `lily58.yaml`, `lily58.svg`, `corne.yaml`, `corne.svg` with **all combos**.
 
-## Raccourcis utiles
+## Useful Shortcuts
 
-| Raccourci | Action |
+| Shortcut | Action |
 |---|---|
-| `Space + Enter` | `NumWord` (couche chiffres auto) |
+| `Space + Enter` | `NumWord` (auto-disabling number layer) |
 | `Y + U` | `Cmd+Tab` (macOS) / `Alt+Tab` (Windows) |
-| `B + N` | Basculer `Macos` ↔ `Windows` |
-| `Lower + Raise` | Activer `Dev` |
-| `Dev + I/O/P/N/M/,/.` | `é è ê à ù ç €` (macOS QWERTY U.S.) |
-| `Lower + Shift gauche` *(Corne)* | Allumer / éteindre les LED (`RGB_TOG`) |
+| `B + N` | Toggle `Macos` ↔ `Windows` |
+| `Lower + Raise` | Activate `Dev` layer |
+| `Dev + I/O/P/N/M/,/.` | `é è ê à ù ç €` (macOS US-QWERTY) |
+| `Lower + Left Shift` *(Corne)* | Toggle RGB LEDs (`RGB_TOG`) |
 | `Shift + Backspace` | `Delete` |
 | Double-tap `.` | `. ` + sticky shift |
 
-## Flash & réappairage des moitiés
+## Flashing & Re-pairing
 
-1. Flash `settings_reset.uf2` sur les deux moitiés (double-tap reset → copier le `.uf2`).
-2. Flash `*_left.uf2` sur la gauche et `*_right.uf2` sur la droite.
-3. Appuie **en même temps 1 fois** sur le bouton reset des deux moitiés et attends 5–10 s.
+1. Flash `settings_reset.uf2` onto both halves (double-tap reset → copy the `.uf2`).
+2. Flash `*_left.uf2` onto the left half and `*_right.uf2` onto the right half.
+3. Press the reset button **once on both halves at the same time** and wait 5–10 seconds.
