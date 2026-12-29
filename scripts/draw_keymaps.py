@@ -29,6 +29,7 @@ COMBO_LABELS = {
     "&smart_mouse": '"Mouse"',
     "&num_word RAISE": '"NumWord"',
     "&swapper": '"Win ⇄"',
+    "&swapper_win": '"Win ⇄"',
     "&hml LS(LCTRL) TAB": '{t: "⇥", h: "⌃⇧"}',
     "&kp ESC": '"Esc"',
     "&kp LC(X)": '"Cut"',

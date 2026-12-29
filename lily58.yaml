@@ -418,7 +418,8 @@ combos:
 - {p: [0, 11], k: "Game", l: ['Macos', 'Windows']}
 - {p: [15, 16], k: "Mouse", l: ['Macos', 'Windows']}
 - {p: [53, 54], k: "NumWord", l: ['Macos', 'Windows'], align: bottom, o: 0.15}
-- {p: [18, 19], k: "Win ⇄", l: ['Macos', 'Windows']}
+- {p: [18, 19], k: "Win ⇄", l: ['Macos']}
+- {p: [18, 19], k: "Win ⇄", l: ['Windows']}
 - {p: [26, 27], k: {t: "⇥", h: "⌃⇧"}, l: ['Macos', 'Windows']}
 - {p: [14, 15], k: "Esc", l: ['Macos', 'Windows']}
 - {p: [38, 40], k: "Cut", l: ['Macos', 'Windows'], align: bottom, o: 0.25}
